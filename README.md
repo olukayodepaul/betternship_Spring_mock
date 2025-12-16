@@ -1,8 +1,5 @@
-Below is a **clean, interview-ready README** explaining **how to run the code**.
 
----
-
-# 📘 README — Running the Spring Boot Account & Payment API
+#README — Running the Spring Boot Account & Payment API
 
 ## Prerequisites
 
